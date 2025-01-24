@@ -4,8 +4,8 @@ Thank you for your interest in contributing to Richies Bus Schedule! Contributio
 
 ### 1. Familiarize Yourself with the Project
 
-* Check out our [README](link-to-readme) for an overview of the project.
-* Explore the [documentation](link-to-documentation) to understand how things work.
+* Check out our [README](https://github.com/hiromon0125/ritchie-bus-schedule?tab=readme-ov-file#tech-stack) for an overview of the project.
+* [Coming soon]Explore the documentation to understand how things work.
 
 ### 2. Set Up Your Environment
 
