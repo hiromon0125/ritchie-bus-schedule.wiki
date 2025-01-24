@@ -18,6 +18,8 @@ git clone link
 ```bash
 pnpm install
 ``` 
+* Update `.env` file
+<!-- Make a separate doc for this />
 ### 3. Browse the Issue Tracker
 
 * Look for [good first issues](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-good-first-issues) to start contributing.
