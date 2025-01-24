@@ -69,7 +69,7 @@ Read our [Code of Conduct](https://github.com/hiromon0125/ritchie-bus-schedule/w
 -->
 
 ## 4. Join the Discussion
-* Here is a [discord server](https://discord.gg/kEm4haGGG7). While this isn't an official discord server for this project, we have a transportation channel in the server that we use, so you are very welcomed to message us there!
+* Use the [Discussions](https://github.com/hiromon0125/ritchie-bus-schedule/discussions) for any help you need to get started
 
 ## 5. Acknowledgments
 We appreciate every contribution, big or small. Thank you for helping make Richies Bus Schedule better for everyone! 🚀
