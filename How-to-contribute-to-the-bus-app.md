@@ -60,10 +60,16 @@ git push
 
 * We use prettier to style our code, so make sure you run prettier CLI or have the proper extension on your IDE.
 
-### 5. Community Guidelines
+## 3. Community Guidelines
 
 * Be respectful and inclusive.
 * Use clear and concise language when communicating.
 <!--
 Read our [Code of Conduct](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-code-of-conduct).
 -->
+
+## 4. Join the Discussion
+* Here is a [discord server](https://discord.gg/kEm4haGGG7). While this isn't an official discord server for this project, we have a transportation channel in the server that we use, so you are very welcomed to message us there!
+
+## 5. Acknowledgments
+We appreciate every contribution, big or small. Thank you for helping make Richies Bus Schedule better for everyone! 🚀
