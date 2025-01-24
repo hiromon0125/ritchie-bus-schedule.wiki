@@ -18,8 +18,11 @@ git clone link
 ```bash
 pnpm install
 ``` 
-* Update `.env` file
-<!-- Make a separate doc for this />
+* Copy `.env` file
+```bash
+cp .env.example .env
+```
+<!-- Make a separate doc for how to correctly change the values in the env file -->
 ### 3. Browse the Issue Tracker
 
 * Look for [good first issues](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-good-first-issues) to start contributing.
@@ -63,4 +66,4 @@ git push
 * Use clear and concise language when communicating.
 <!--
 Read our [Code of Conduct](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-code-of-conduct).
-/>
+-->
