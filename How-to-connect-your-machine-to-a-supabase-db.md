@@ -27,12 +27,9 @@ This is the web editor for your db you can come back to this dashboard to check 
 3. Copy the text
 
 # 4. Edit the environmental folder
-1. Move to the cloned repo folder
-2. Open a terminal at the root of the repository
-3. Run `cp .env.example .env`
-4. Open the new .env file that was created at the root directory
-5. Paste the text copied from Supabase web site to the file(You can replace the lines with DATABASE_URL and DIRECT_URL)
-6. Make sure you change the `[YOUR-PASSWORD]` to your actual password made previously with the project
+1. Open the .env file that was created at the root directory(Run `cp .env.example .env` if you haven't already)
+2. Paste the text copied from Supabase web site to the file(You can replace the lines with DATABASE_URL and DIRECT_URL)
+3. Make sure you change the `[YOUR-PASSWORD]` to your actual password made previously with the project
 
 # 5. Test your connection
 1. Make sure your are able to run the pnpm command(if not run `npm i -g pnpm`)
