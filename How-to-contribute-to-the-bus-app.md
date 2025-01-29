@@ -29,7 +29,7 @@ cp .env.example .env
 
 ### 4. Browse the Issue Tracker
 
-* Look for [good first issues](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-good-first-issues) to start contributing.
+* Look for [good first issues](https://github.com/hiromon0125/ritchie-bus-schedule/labels/good%20first%20issue) to start contributing.
 * You can also take on feature requests or bug fixes.
 
 ## 2. How to Contribute
