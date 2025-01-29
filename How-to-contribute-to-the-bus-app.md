@@ -22,8 +22,12 @@ pnpm install
 ```bash
 cp .env.example .env
 ```
-<!-- Make a separate doc for how to correctly change the values in the env file -->
-### 3. Browse the Issue Tracker
+
+### 3. Connect to free external services
+1. [Connect to Supabase DB](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/How-to-set-up-your-local-machine-to-hook-up-with-a-supabase-db)
+2. Connect to Clerk(Document coming soon)
+
+### 4. Browse the Issue Tracker
 
 * Look for [good first issues](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-good-first-issues) to start contributing.
 * You can also take on feature requests or bug fixes.
