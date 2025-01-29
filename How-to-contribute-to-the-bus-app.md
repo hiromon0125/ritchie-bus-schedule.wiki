@@ -25,7 +25,7 @@ cp .env.example .env
 
 ### 3. Connect to free external services
 1. [Connect to Supabase DB](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/How-to-connect-your-machine-to-a-supabase-db)
-2. Connect to Clerk(Document coming soon)
+2. [Connect to Clerk](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/How-to-connect-your-machine-to-Clerk-Authentication-Service)
 
 ### 4. Browse the Issue Tracker
 
