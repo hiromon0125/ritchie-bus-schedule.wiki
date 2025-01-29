@@ -34,14 +34,13 @@ cp .env.example .env
 
 ## 2. How to Contribute
 ### 1. Reporting Bugs
-* Use the [issue template](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-issue-template) to report bugs.
+* Use the [issue template](https://github.com/hiromon0125/ritchie-bus-schedule/issues/new?template=bug_report.md) to report bugs.
 * Provide as much detail as possible, including steps to reproduce, expected behavior, and screenshots.
 
 ### 2. Suggesting Features
-* Submit your feature ideas through the [feature request template](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/_new#link-to-feature-request-template).
+* Submit your feature ideas through the [feature request template](https://github.com/hiromon0125/ritchie-bus-schedule/issues/new?template=feature_request.md).
 
 ### 3. Submitting Code Changes
-
 * Before starting, check for open issues or create one to discuss your idea.
 * Create a new branch for your work:
 ```bash
