@@ -64,6 +64,6 @@ Alternatively, if you already created an account when testing the app:
 * Select the manager role with the higher privilege
 * Finish by clicking "Add user"
 
-Know that you can always change the roles of the account in this dashboard, but I would recommend just creating two accounts to test out both perspectives.
+You should know that you can always change the roles of the account in this dashboard, but I would recommend just creating two accounts to test out both perspectives. Once you have followed all of the steps above when you run the project and navigate to the home page of the app, you should see the "manage" button in the header or if you are on mobile, when you open the profile menu there should be a similar button.
 
 You are now officially done setting up the project and are now able to tackle any issues in this project!
