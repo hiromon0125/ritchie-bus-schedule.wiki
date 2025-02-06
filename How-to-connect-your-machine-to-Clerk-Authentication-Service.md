@@ -29,8 +29,8 @@ However, to setup the roles we need at least one user that has higher privilege.
 * Go to Clerk dashboard and navigate to the project's "configure" tab
 * Open "Organization management" > "Roles and Permissions"
 * Press "Create new role"
-* You should have one role with a key of "admin"
-* They should have the following permissions:
+* You should have one role with a key of "admin"(This key is how we identify the role, so make sure you follow this step)
+* It doesn't matter what permissions they have, but this is what I gave:
 <img width="439" alt="image" src="https://github.com/user-attachments/assets/5a17c821-8bc4-4fcd-b522-e6fbc56901ad" />
 
 * Additionally, you should make a default role that is for the regular user
