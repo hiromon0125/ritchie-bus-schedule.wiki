@@ -18,7 +18,7 @@ Go to https://dashboard.clerk.com/
 2. Open the .env file
 3. Paste the copied text into the file(You can replace the `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` and `CLERK_SERCRET_KEY`)
 
-# 3. Setup roles
+# 4. Setup roles
 One feature that we heavily rely on clerk for software security is a management role.
 Our app has two completely separate sides. First perspective from the regular user regardless of whether they are signed in or not. Second perspective from the manager's or application maintainer's perspective. The manger is the person that would be responsible for managing the routes and making sure that the buses' schedules are always accurate. 
 
