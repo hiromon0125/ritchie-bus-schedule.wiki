@@ -8,6 +8,6 @@
 ## Related Repositories
 
 ### RIT Schedule Scrapers
-[rit-schedule-scraper](https://github.com/hiromon0125/rit-schedule-scraper) is meant to be run locally, for scraping RIT's bus schedules into a csv format.
+[rit-schedule-scraper](https://github.com/hiromon0125/rit-schedule-scraper) is meant to be run locally, for scraping RIT's bus schedules into a csv format. This is usefully for quickly changing entire routes for a bus on the management tool on development as well as on production.
 
-[rit-service-info-scraper](https://github.com/hiromon0125/rit-service-info-scraper) is a version of this that is specifically made to be hosted on the cloud (like cloudflare). It was made partly as a learning project to try out cloudflare services and partly to keep different aspects of this project separated
+[rit-service-info-scraper](https://github.com/hiromon0125/rit-service-info-scraper) is a version of this that is specifically made to be hosted on the cloud (like cloudflare). It was made partly as a learning project to try out cloudflare services and partly to keep different aspects of this project separated.
