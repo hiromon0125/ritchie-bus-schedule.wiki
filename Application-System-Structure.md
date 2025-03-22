@@ -11,7 +11,9 @@ The application is broken down into two systems: Vercel(main system), Cloudflare
 * Vercel handles the bulk of the work as it is responsible for the entire frontend layer and majority of API layer.
 * Cloudflare handles the core functionality of the service info feature where the server scrapes the RIT transportation web site for data.
 
-This was done to decouple the responsibility of the Vercel to only handling web app hosting and data management. The Cloudflare system is used to handle heavily coupled code to RIT transportation website and faster deployment for quick fixes. In case the Website changes in unexpected ways. Currently, Cloudflare only handles service info feature, but it could be expanded to handle more data collection like real-time location data, non-RIT bus service data, and there are also ideas for potentially automating entire schedule collection for RIT bus schedules that are currently manually maintained. This usage of Cloudflare workers is highly beneficial and should always be prioritized if possible. 
+This was done to decouple the responsibility of the Vercel to only handling web app hosting and data management. The Cloudflare system is used to handle heavily coupled code to RIT transportation website and faster deployment for quick fixes in case the RIT website changes in unexpected ways. Currently, Cloudflare only handles service info feature, but it could be expanded to handle more data collection like real-time location data, non-RIT bus service data, and there are also ideas for potentially automating entire schedule collection for RIT bus schedules that are currently manually maintained. This usage of Cloudflare workers is highly beneficial and should always be prioritized if possible.
+
+One major difference between the two is the pricing. While Vercel prices host services based on computation time, the Cloudflare prices its hosting service on request count this allows us to use Cloudflare for heavy computation work like data cleaning and parsing. Where Vercel is used for fast and short requests list web application requests.
 
 ## Server-less architecture
 
