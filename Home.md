@@ -13,6 +13,8 @@
 [rit-service-info-scraper](https://github.com/hiromon0125/rit-service-info-scraper) is a version of this that is specifically made to be hosted on the cloud (like cloudflare). It was made partly as a learning project to try out cloudflare services and partly to keep different aspects of this project separated.
 
 ## Setups
+The entire setup guide can be found [here](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/How-to-contribute-to-the-bus-app#1-getting-started).
+
 Follow each guide below to setup your project on your machine:
 * [Clerk auth](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/Connecting-to-Clerk-Authentication-Service)
 * [Supabase db](https://github.com/hiromon0125/ritchie-bus-schedule/wiki/Connecting-to-Supabase)
