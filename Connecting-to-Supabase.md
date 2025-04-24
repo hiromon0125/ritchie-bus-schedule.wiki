@@ -1,3 +1,7 @@
+> [!NOTE]
+> Thanks to @Minkedup we now have a postgres docker instance that can be used instead of supabase.
+> Just run `docker compose up`, and you can skip this whole doc.
+
 This project uses supabase as the db to hold all of our data and if you need any interactions with the app, you will need access to the supabase db. Fortunately, Supabase has a free tier and you can use that to test out the app on your local machine while you are editing the code.
 
 > [!NOTE]
